@@ -1,4 +1,4 @@
-# Tiimi Focus koosseis 
+# Tiimi Appi koosseis 
 
 - Stefan Ehin
 - Kevin Kahar
